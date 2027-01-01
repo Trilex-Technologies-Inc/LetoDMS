@@ -1,4 +1,15 @@
 --------------------------------------------------------------------------------
+                     Changes in version 5.3b
+--------------------------------------------------------------------------------
+- Fixed path traversal and arbitrary file writes in the chunked-upload endpoints
+  op.AddMultiDocument.php, op.AddFile2.php and op.UpdateDocument2.php. Uploads now
+  validate CSRF tokens, destination permissions and chunk metadata before staging.
+- Fixed continued processing after access-denied and document-lock errors.
+- Thank you to kta1kri (https://github.com/kta1kri) for responsibly reporting these
+  vulnerabilities and providing reproduction details. We appreciate their help
+  improving LetoDMS security.
+
+--------------------------------------------------------------------------------
                      Changes in version 4.0.0
 --------------------------------------------------------------------------------
 - completely new user interface based on bootstrap

@@ -20,7 +20,7 @@
 
 class LetoDMS_Version {
 
-	var $_number = "5.2b";
+	var $_number = "5.3b";
 	var $_string = "LetoDMS";
 
 	function __construct() {
