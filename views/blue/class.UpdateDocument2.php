@@ -72,7 +72,7 @@ class LetoDMS_View_UpdateDocument2 extends LetoDMS_Blue_Style {
 		// privileges.
 		$docAccess = $document->getApproversList();
 
-		$this->printUploadApplet('../op/op.UpdateDocument2.php', array('folderid'=>$folder->getId(), 'documentid'=>$document->getId()), 1, array('version_comment'=>1));
+		$this->printUploadApplet('../op/op.UpdateDocument2.php', array('formtoken'=>createFormKey('updatedocument'), 'folderid'=>$folder->getId(), 'documentid'=>$document->getId()), 1, array('version_comment'=>1));
 
 		$this->contentContainerEnd();
 		$this->htmlEndPage();

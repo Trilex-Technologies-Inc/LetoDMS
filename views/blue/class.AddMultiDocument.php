@@ -59,7 +59,7 @@ function chooseCategory(form, cats) {
 	// privileges.
 	$docAccess = $folder->getApproversList();
 
-	$this->printUploadApplet('../op/op.AddMultiDocument.php', array('folderid'=>$folder->getId()));
+	$this->printUploadApplet('../op/op.AddMultiDocument.php', array('formtoken'=>createFormKey('adddocument'), 'folderid'=>$folder->getId()));
 
 	$this->contentContainerEnd();
 	$this->htmlEndPage();

@@ -147,7 +147,7 @@ visual themes do not gain the modern theme switch.
 Administrators can open **Admin Tools → Version information** and use **Check
 for updates** to compare the installed version with published releases from
 `Trilex-Technologies-Inc/LetoDMS` on GitHub. The current development version is
-**5.2b**. Beta installations include prereleases by default; the checkbox can
+**5.3b**. Beta installations include prereleases by default; the checkbox can
 limit the comparison to stable releases. Legacy tags such as `5.1b-php8.3` are
 recognized as application beta versions, with the PHP suffix excluded from the
 application-version comparison.
@@ -161,7 +161,7 @@ and a writable cache location are required. Opening the information page alone
 does not contact GitHub.
 
 To make a version discoverable, publish a **GitHub Release** with a comparable
-version tag, for example `v5.2b` or `v5.2.0`. A branch commit or a Git tag by itself
+version tag, for example `v5.3b` or `v5.3.0`. A branch commit or a Git tag by itself
 is not a published release. Older published releases do not cause downgrade
 recommendations; a development build can legitimately be newer than the newest
 published release. The panel links to release notes/downloads for manual review.

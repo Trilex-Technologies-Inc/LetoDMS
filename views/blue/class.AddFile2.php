@@ -44,7 +44,7 @@ class LetoDMS_View_AddFile2 extends LetoDMS_Blue_Style {
 		$this->contentHeading(getMLText("linked_files"));
 		$this->contentContainerStart();
 
-		$this->printUploadApplet('../op/op.AddFile2.php', array('documentid'=>$document->getId()), 1, array('name'=>1, 'comment'=>1));
+		$this->printUploadApplet('../op/op.AddFile2.php', array('formtoken'=>createFormKey('addfile'), 'documentid'=>$document->getId()), 1, array('name'=>1, 'comment'=>1));
 
 		$this->contentContainerEnd();
 		$this->htmlEndPage();
